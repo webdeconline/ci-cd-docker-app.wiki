@@ -72,3 +72,13 @@ A dockerfile is a text file with instructions to build your own Docker image.
 - docker ps (shows the running containers)
 <img width="1378" height="553" alt="dockercompose" src="https://github.com/user-attachments/assets/e10b0845-4d20-4cc5-9340-a6ed76dcacf0" />
 <img width="1356" height="96" alt="composeps" src="https://github.com/user-attachments/assets/95dd202e-0928-4d6c-b4c9-e2b1b84a39d5" />
+
+--------------------------------------------------------------------------------
+
+# Extra
+<img width="1217" alt="kubernetes" src="https://github.com/user-attachments/assets/5c604f5d-cdfb-44b8-b600-641fd8759d25" />
+
+## Kubernetes
+
+
+
