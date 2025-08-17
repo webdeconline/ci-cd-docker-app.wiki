@@ -15,7 +15,7 @@ I chose **Drupal**, because it’s often used in bigger projects and I wanted to
 
 ------------------------------------------------------------------------
 
-#Installing Drupal with Docker
+## Installing Drupal with Docker
 - Step 1 create a workfolder
 <img width="252" height="26" alt="folder" src="https://github.com/user-attachments/assets/421002ab-f30b-4bfd-9282-8feb12f7ebd6" />
 - Step 2 Create a docker-compose.yml file
