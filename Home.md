@@ -5,4 +5,3 @@
 3. [Docker](Docker)
 4. [CMS](CMS)
 5. [MongoDB](MongoDB)
-6. [CheatSheet](CheatSheet)
