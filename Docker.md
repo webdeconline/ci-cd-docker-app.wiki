@@ -56,3 +56,13 @@ A dockerfile is a text file with instructions to build your own Docker image.
 - docker stop   (stops the container by using the container_id '968778ed02ff')
 <img width="1301" height="112" alt="activecotnainer" src="https://github.com/user-attachments/assets/9f400bb6-4a01-4411-86f6-a667f3ed3d16" />
 <img width="1132" height="127" alt="stopcontainer" src="https://github.com/user-attachments/assets/830773cc-caf3-4ce6-a5eb-4f1099afc32f" />
+
+--------------------------------------------------------------------------------
+## Docker Compose
+- Docker Compose allows you to run multiple applications using a single file
+
+#Run
+- docker-compose up -d  (starts all the defined containers in the file)
+- docker ps (shows the running containers)
+<img width="1378" height="553" alt="dockercompose" src="https://github.com/user-attachments/assets/e10b0845-4d20-4cc5-9340-a6ed76dcacf0" />
+<img width="1356" height="96" alt="composeps" src="https://github.com/user-attachments/assets/95dd202e-0928-4d6c-b4c9-e2b1b84a39d5" />
