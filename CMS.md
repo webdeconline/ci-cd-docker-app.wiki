@@ -47,3 +47,9 @@ You can add pages, change text, upload photos or videos, and manage users.
 
 - WORKING DRUPAL
 
+<img width="1058" height="861" alt="setupdatabase" src="https://github.com/user-attachments/assets/5f45da85-3f0e-47ef-a9e4-9f233b9d603c" />
+<img width="1211" height="722" alt="installing" src="https://github.com/user-attachments/assets/7c7de897-b168-44ea-bd29-fb15d36e6768" />
+<img width="1075" height="921" alt="configsite1" src="https://github.com/user-attachments/assets/a5dee34b-2c67-46a3-b7d0-c0b6bf53383e" />
+<img width="614" height="513" alt="configsite2" src="https://github.com/user-attachments/assets/66a2819f-4ea0-4e44-805c-63214119012a" />
+
+
