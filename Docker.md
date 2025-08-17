@@ -14,10 +14,11 @@ Docker is a platform that allowss you to run applications inside 'containers'.
 --------------------------------------------------------------------------------
 
 ## Installation
-I installed Docker Desktop on my computer.
 
-<img width="1750" height="159" alt="docker" src="https://github.com/user-attachments/assets/9a655a50-5022-4be2-a193-3781d03a4b89" />
+I went to this link to download the Desktop version of Docker : https://www.docker.com/products/docker-desktop/
+<img width="1884" height="981" alt="paginadownload" src="https://github.com/user-attachments/assets/81756e13-6345-455c-b9da-f7cd4a1c5e63" />
 
+![downloadknop](https://github.com/user-attachments/assets/65599d7c-f20f-4b2b-b962-77545631a21a)
 
 To check the installation I used:
 
