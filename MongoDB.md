@@ -1,3 +1,6 @@
+
+<img width="474" height="336" alt="logo" src="https://github.com/user-attachments/assets/ee5464dd-4f5c-4c22-a2fe-d57d5f54b332" />
+
 # MongoDB
 
 ## Introduction
