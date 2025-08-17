@@ -14,11 +14,19 @@ With a CMS you can do things like:
 - Manage different users and their roles (for example: admin, editor, or just a visitor account)
 - ...
 
+## Who uses a CMS?:
+- Companies => they use it to manage their website, news, product pages....
+- School => for student portals and course material
+- Bloggers => they use it to easily publish articles, pictures, videos....
+-...
+
+
 
 **Popular CMS examples**:  
 - WordPress => very popular for blogs and small websites 
 - Joomla    => a bit more technical, but flexible if you know how to use it 
 - Drupal    => powerful, secure, and often chosen for larger projects (fun fact: it was originally developed in Belgium)
+
 
 ## Installation
 - create a workfolder
