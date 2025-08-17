@@ -31,3 +31,5 @@ You can add pages, change text, upload photos or videos, and manage users.
 <img width="1322" height="288" alt="livecontainers" src="https://github.com/user-attachments/assets/9e631d06-12b0-405b-bd78-bfef26e680c5" />
 
 
+----------------------------------------------------------------------------
+#Config  Drupal
