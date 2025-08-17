@@ -12,3 +12,9 @@ This makes MongoDB very flexible. It is often choosen when applications need a d
 - Native JSON support => works with JSON, which is ideal for modern web applications
 
 -----------------------------------------------------------------------------
+
+## Installation
+
+- Create
+- Create a docker-compose.yml file
+- Run the docker-compose.yml file
