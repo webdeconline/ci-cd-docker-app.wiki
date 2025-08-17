@@ -34,8 +34,8 @@ With a CMS you can do things like:
 - add code to docker-compose.yml file 
 <img width="400"  alt="folder" src="https://github.com/user-attachments/assets/3676a6d9-2b4d-4f9c-ac3f-eafc1b73575d" />
 <img width="300"  alt="file" src="https://github.com/user-attachments/assets/1f0f8852-252c-4859-a576-35c13d38b6d3" />
-<img width="600"  alt="codeyml" src="https://github.com/user-attachments/assets/79813a1c-ce41-4736-91e9-27581c365acf" />
-
+<img width="600"  alt="codeyml" src="https://github.com/user-attachments/assets/e9145e1e-6f5f-4769-8669-1a8d0bc1a216" />
+ 
 
 ----------------------------------------------------------------------------
 ## Start the  containers
