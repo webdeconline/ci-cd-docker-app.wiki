@@ -1,5 +1,5 @@
 
-<img width="753" height="543" alt="logo" src="https://github.com/user-attachments/assets/66fe8fb4-b5d5-4ec1-ba3e-592d3f7aec7d" />
+<img width="1200" height="350" alt="logo" src="https://github.com/user-attachments/assets/66fe8fb4-b5d5-4ec1-ba3e-592d3f7aec7d" />
 
 # CMS (Content Management System)
 
