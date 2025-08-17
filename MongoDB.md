@@ -15,6 +15,12 @@ This makes MongoDB very flexible. It is often choosen when applications need a d
 - Native JSON support => works with JSON, which is ideal for modern web applications
 - MOST IMPORTANT FOR => FREE! 
 
+## Who uses MongoDB?:
+- Companies => for customer data ....
+- Social Platforms => they use it to store user profiles info,comments, like, posts...
+- Gaming apps => they use it to manage real-time player data
+- ...
+
 -----------------------------------------------------------------------------
 
 ## Installation
