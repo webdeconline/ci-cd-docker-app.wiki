@@ -1,17 +1,17 @@
 # CI/CD Pipeline met Docker & GitHub Actions
 
-- Wat is CI/CD?
+## Wat is CI/CD?
   - CI = continious integration : elke keer als je code wijzigt dan wordt die automatisch getest of gebouwd
   - CD = continous deployment : als de testen goed zijn dan word de code vanzelf terug live gezet
 
 In deze project gebruik ik github actions als CI/CD tool en docker om een image van mijn app te bouwen en te posten op docker hub
 
-- Wat zijn de voordelen van CI/CD?
+## Wat zijn de voordelen van CI/CD?
   - automatisch bouwen
   - je moet niet manueel docker builds of deploys doen
 
 
-- Hoe het ik het aangepakt?
+## Hoe het ik het aangepakt?
   - Ik heb een eenvoudige python flask wrebapp gebruikt in visual studio code
   - Code aangepast naar mijn goesting
   - Ik heb een dockerfile aangemaakt zodat mijn app in een container kan draaien
