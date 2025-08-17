@@ -15,7 +15,7 @@ You can add pages, change text, upload photos or videos, and manage users.
 - create docker-compose.yml file
 - add code to docker-compose.yml file 
 <img width="400"  alt="folder" src="https://github.com/user-attachments/assets/3676a6d9-2b4d-4f9c-ac3f-eafc1b73575d" />
-<img width="400"  alt="file" src="https://github.com/user-attachments/assets/1f0f8852-252c-4859-a576-35c13d38b6d3" />
+<img width="300"  alt="file" src="https://github.com/user-attachments/assets/1f0f8852-252c-4859-a576-35c13d38b6d3" />
 <img width="600"  alt="codeyml" src="https://github.com/user-attachments/assets/79813a1c-ce41-4736-91e9-27581c365acf" />
 
 
