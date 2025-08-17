@@ -13,9 +13,9 @@ With a CMS you can do things like:
 
 
 **Popular CMS examples**:  
-- WordPress => great for blogs and small sites  
-- Joomla    => flexible, but a bit more technical  
-- Drupal    => secure, powerful, and… Belgian 
+- WordPress => very popular for blogs and small websites 
+- Joomla    => a bit more technical, but flexible if you know how to use it 
+- Drupal    => powerful, secure, and often chosen for larger projects (fun fact: it was originally developed in Belgium)
 
 ## Installation
 - create a workfolder
