@@ -12,3 +12,9 @@ You can add pages, change text, upload photos or videos, and manage users.
 - Drupal    => secure, powerful, and… Belgian 
 
 I chose **Drupal**, because it’s often used in bigger projects and I wanted to try it out.
+
+------------------------------------------------------------------------
+
+##Installing Drupal with Docker
+*Step 1: Create a docker-compose.yml file 
+
