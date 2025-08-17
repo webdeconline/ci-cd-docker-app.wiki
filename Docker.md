@@ -82,3 +82,4 @@ A dockerfile is a text file with instructions to build your own Docker image.
 
 
 
+<img width="927" height="524" alt="kuberinfo" src="https://github.com/user-attachments/assets/72765555-331b-4178-99af-dae40612cd64" />
