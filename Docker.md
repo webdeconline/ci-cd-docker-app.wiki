@@ -44,7 +44,7 @@ Docker is a platform that allowss you to run applications inside 'containers'.
 
 A dockerfile is a text file with instructions to build your own Docker image.
 
-#Example Dockerfile
+## Example Dockerfile
 
 - FROM nginx:alpine   (small nginx server)
 - COPY index.html /usr/share/nginx/html    (copy my HTML file to the container)
@@ -67,7 +67,7 @@ A dockerfile is a text file with instructions to build your own Docker image.
 ## Docker Compose
 - Docker Compose allows you to run multiple applications using a single file
 
-#Run
+## Run
 - docker-compose up -d  (starts all the defined containers in the file)
 - docker ps (shows the running containers)
 <img width="1378" height="553" alt="dockercompose" src="https://github.com/user-attachments/assets/e10b0845-4d20-4cc5-9340-a6ed76dcacf0" />
