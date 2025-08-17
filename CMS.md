@@ -10,7 +10,6 @@ You can add pages, change text, upload photos or videos, and manage users.
 - Joomla    => flexible, but a bit more technical  
 - Drupal    => secure, powerful, and… Belgian 
 
-------------------------------------------------------------------------
 ## Installation
 - create a workfolder
 <img width="400"  alt="folder" src="https://github.com/user-attachments/assets/3676a6d9-2b4d-4f9c-ac3f-eafc1b73575d" />
