@@ -20,7 +20,7 @@ You can add pages, change text, upload photos or videos, and manage users.
 
 
 ----------------------------------------------------------------------------
-#Start the  containers
+# Start the  containers
 
 - docker compose up -d  (you start the container)
 
@@ -32,4 +32,18 @@ You can add pages, change text, upload photos or videos, and manage users.
 
 
 ----------------------------------------------------------------------------
-#Config  Drupal
+# Config  Drupal
+
+- Choose language
+- Choose profile
+- Verify requirements
+  - Database type
+  - Database name
+  - Database username
+  - Database password
+- Setup database
+- Install site
+- Configure site
+
+- WORKING DRUPAL
+
