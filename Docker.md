@@ -1,4 +1,4 @@
-# # Docker Basics
+# Docker Basics
 
 ## Introduction
 Docker is a platform that allowss you to run applications inside 'containers'.
@@ -22,7 +22,7 @@ To check the installation I used:
 
 
 --------------------------------------------------------------------------------
-# ## Basic Commands
+## Basic Commands
 
 - docker run hello-world      (runs a test container)
 - docker ps -a                (list of al the containers)
@@ -34,7 +34,7 @@ To check the installation I used:
 
 
 --------------------------------------------------------------------------------
-# ## Dockerfile
+## Dockerfile
 
 A dockerfile is a text file with instructions to build your own Docker image.
 
@@ -51,3 +51,8 @@ A dockerfile is a text file with instructions to build your own Docker image.
 <img width="1136" height="55" alt="run" src="https://github.com/user-attachments/assets/37c1687e-b3a4-4a9c-8fc8-40d373fa72e9" />
 
 #Stop a container
+
+- docker ps  (shows the active containers)
+- docker stop   (stops the container by using the container_id '968778ed02ff')
+<img width="1301" height="112" alt="activecotnainer" src="https://github.com/user-attachments/assets/9f400bb6-4a01-4411-86f6-a667f3ed3d16" />
+<img width="1132" height="127" alt="stopcontainer" src="https://github.com/user-attachments/assets/830773cc-caf3-4ce6-a5eb-4f1099afc32f" />
