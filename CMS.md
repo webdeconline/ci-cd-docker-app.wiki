@@ -1,5 +1,6 @@
 
-![logo](https://github.com/user-attachments/assets/34683da8-4ba4-4cf1-9c41-26fcdfba6bbb)
+<img width="753" height="543" alt="logo" src="https://github.com/user-attachments/assets/66fe8fb4-b5d5-4ec1-ba3e-592d3f7aec7d" />
+
 # CMS (Content Management System)
 
 
