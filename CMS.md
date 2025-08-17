@@ -27,7 +27,7 @@ With a CMS you can do things like:
 
 
 ----------------------------------------------------------------------------
-# Start the  containers
+## Start the  containers
 
 - docker compose up -d  (you start the container)
 
@@ -39,7 +39,7 @@ With a CMS you can do things like:
 
 
 ----------------------------------------------------------------------------
-# Config  Drupal
+## Config  Drupal
 
 - Choose language
 - Choose profile
