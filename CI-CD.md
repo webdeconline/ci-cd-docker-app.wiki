@@ -1,5 +1,5 @@
 
-<img width="2160" height="1138" alt="logo" src="https://github.com/user-attachments/assets/35225eb0-58a4-46d2-9c64-b58b919f26a9" />
+<img width="700" height="600" alt="logo" src="https://github.com/user-attachments/assets/35225eb0-58a4-46d2-9c64-b58b919f26a9" />
 
 # CI/CD Pipeline with Docker & GitHub Actions  
 
