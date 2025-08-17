@@ -1,4 +1,4 @@
-# # Welkom to my DecOps Wiki!
+# Welkom to my DecOps Wiki!
 
 1. [Home](Home)
 2. [CI/CD](CI-CD)
