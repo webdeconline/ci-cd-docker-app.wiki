@@ -16,5 +16,5 @@ I chose **Drupal**, because it’s often used in bigger projects and I wanted to
 ------------------------------------------------------------------------
 
 ##Installing Drupal with Docker
-*Step 1: Create a docker-compose.yml file 
+**Step 1: Create a docker-compose.yml file 
 
