@@ -52,7 +52,7 @@ A dockerfile is a text file with instructions to build your own Docker image.
 
 #Stop a container
 
-- docker ps  (shows the active containers)
+- docker ps  (shows active containers)
 - docker stop   (stops the container by using the container_id '968778ed02ff')
 <img width="1301" height="112" alt="activecotnainer" src="https://github.com/user-attachments/assets/9f400bb6-4a01-4411-86f6-a667f3ed3d16" />
 <img width="1132" height="127" alt="stopcontainer" src="https://github.com/user-attachments/assets/830773cc-caf3-4ce6-a5eb-4f1099afc32f" />
