@@ -72,4 +72,10 @@ With a CMS you can do things like:
 <img width="1887" height="924" alt="image" src="https://github.com/user-attachments/assets/ce8fa9e1-c93d-44ce-b36b-0faf568197d6" />
 
 
+-------------------------------------------------------------------------
+
+## Sources
+- https://hub.docker.com/_/drupal
+- https://hub.docker.com/_/mariadb
+
 
