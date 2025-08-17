@@ -63,7 +63,7 @@ With a CMS you can do things like:
 - Install site
 - Configure site
 
-- WORKING DRUPAL
+- With Docker and Drupal, I was able to get a fullu working CMS environment!
 
 <img width="1058" height="861" alt="setupdatabase" src="https://github.com/user-attachments/assets/5f45da85-3f0e-47ef-a9e4-9f233b9d603c" />
 <img width="1211" height="722" alt="installing" src="https://github.com/user-attachments/assets/7c7de897-b168-44ea-bd29-fb15d36e6768" />
