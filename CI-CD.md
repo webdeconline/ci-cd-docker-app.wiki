@@ -1,14 +1,19 @@
-# CI/CD Pipeline met Docker & GitHub Actions
+# CI/CD Pipeline with Docker & GitHub Actions  
 
-## Wat is CI/CD?
-  - CI = continious integration : elke keer als je code wijzigt dan wordt die automatisch getest of gebouwd
-  - CD = continous deployment : als de testen goed zijn dan word de code vanzelf terug live gezet
+--------------------------------------------------------------------------------
 
-In deze project gebruik ik github actions als CI/CD tool en docker om een image van mijn app te bouwen en te posten op docker hub
+## What is CI/CD?  
+- **CI (Continuous Integration):** every time you change your code, it is automatically tested or built.  
+- **CD (Continuous Deployment):** if the tests pass successfully, the code is automatically deployed live.  
 
-## Wat zijn de voordelen van CI/CD?
-  - automatisch bouwen
-  - je moet niet manueel docker builds of deploys doen
+In this project, I use **GitHub Actions** as the CI/CD tool and **Docker** to build an image of my app and push it to **Docker Hub**.  
+
+--------------------------------------------------------------------------------
+
+## Benefits of CI/CD  
+- Automatic builds  
+- No need to manually create Docker builds or deployments  
+
 
 
 ## Hoe het ik het aangepakt?
