@@ -13,6 +13,7 @@ This makes MongoDB very flexible. It is often choosen when applications need a d
 - Scalability => MongoDB is designed to hangle big workloads and can scale horizontaly across multiple servers
 - Proven in practice => it is used by many well-known companies such as Netflix, Uber, Ebay....
 - Native JSON support => works with JSON, which is ideal for modern web applications
+- MOST IMPORTANT FOR => FREE! 
 
 -----------------------------------------------------------------------------
 
