@@ -6,3 +6,8 @@
 3. [Docker](Docker)
 4. [CMS](CMS)
 5. [MongoDB](MongoDB)
+
+## Introduction
+This wiki is a collection of my work for learning DevOps concepts.
+It covers topics like CI/CD pipelines, Docker, CMS and MongoDB.
+The goal is to show how these technology work together in practice.
