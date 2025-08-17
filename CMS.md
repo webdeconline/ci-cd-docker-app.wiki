@@ -2,8 +2,15 @@
 
 
 ## What is a CMS?
-A CMS is software that lets you build and manage a website without coding everything yourself.  
-You can add pages, change text, upload photos or videos, and manage users.  
+A CMS (Content Management System) is basically a tool that makes it easier to create and manage websites. Instead of coding everything by hand in HTML, CSS or PHP, you get a kind of dashboard where you can quickly add and update content.
+
+With a CMS you can do things like:
+- Add new pages or edit existing ones
+- Change text whenever you want without digging into the code
+- Upload pictures, videos, or documents
+- Manage different users and their roles (for example: admin, editor, or just a visitor account)
+- ...
+
 
 **Popular CMS examples**:  
 - WordPress => great for blogs and small sites  
@@ -51,5 +58,7 @@ You can add pages, change text, upload photos or videos, and manage users.
 <img width="1211" height="722" alt="installing" src="https://github.com/user-attachments/assets/7c7de897-b168-44ea-bd29-fb15d36e6768" />
 <img width="1075" height="921" alt="configsite1" src="https://github.com/user-attachments/assets/a5dee34b-2c67-46a3-b7d0-c0b6bf53383e" />
 <img width="614" height="513" alt="configsite2" src="https://github.com/user-attachments/assets/66a2819f-4ea0-4e44-805c-63214119012a" />
+<img width="1887" height="924" alt="image" src="https://github.com/user-attachments/assets/ce8fa9e1-c93d-44ce-b36b-0faf568197d6" />
+
 
 
