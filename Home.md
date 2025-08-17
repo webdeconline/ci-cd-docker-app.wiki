@@ -14,3 +14,11 @@
 This wiki is a collection of my work for learning DevOps concepts.
 It covers topics like CI/CD pipelines, Docker, CMS and MongoDB.
 The goal is to show how these technology work together in practice.
+
+---------------------------------------------------------------------------
+
+## Useful Links
+- https://docs.docker.com
+- https://www.mongodb.com/docs/
+- https://www.drupal.org
+- https://kubernetes.io
