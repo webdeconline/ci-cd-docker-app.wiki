@@ -23,9 +23,9 @@ This makes MongoDB very flexible. It is often choosen when applications need a d
 
 -----------------------------------------------------------------------------
 ## Basic Commands
-<img width="396" height="446" alt="dockercommands" src="https://github.com/user-attachments/assets/c8c833d4-8c06-4d47-8dee-0c6908e6ff48" />
-<img width="293" height="215" alt="composecommands" src="https://github.com/user-attachments/assets/35e51797-027e-4e23-a293-8c2bb96b49cb" />
-<img width="574" height="368" alt="mongodbcommands" src="https://github.com/user-attachments/assets/d55cd5c7-08bc-4223-b04e-01d57eb74c07" />
+<img width="450"  alt="dockercommands" src="https://github.com/user-attachments/assets/c8c833d4-8c06-4d47-8dee-0c6908e6ff48" />
+<img width="350"  alt="composecommands" src="https://github.com/user-attachments/assets/35e51797-027e-4e23-a293-8c2bb96b49cb" />
+<img width="600"  alt="mongodbcommands" src="https://github.com/user-attachments/assets/d55cd5c7-08bc-4223-b04e-01d57eb74c07" />
 
 
 -----------------------------------------------------------------------------
