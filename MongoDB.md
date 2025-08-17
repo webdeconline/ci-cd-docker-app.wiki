@@ -8,6 +8,7 @@ This makes MongoDB very flexible. It is often choosen when applications need a d
 ## Advantages of MongoDB
 - No fixed schema => you don't have to define all fields in advance, which makes it easier to adapt as your applications grows
 - Scalability => MongoDB is designed to hangle big workloads and can scale horizontaly across multiple servers
-- Works natively with JSON => it is used by many well-known companies such as Netflix, Uber, Ebay....
+- Proven in practice => it is used by many well-known companies such as Netflix, Uber, Ebay....
+- Native JSON support => works with JSON, which is ideal for modern web applications
 
 -----------------------------------------------------------------------------
