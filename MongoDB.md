@@ -18,7 +18,7 @@ This makes MongoDB very flexible. It is often choosen when applications need a d
 - create a workfolder
 - create a docker-compose.yml file
 - run the docker-compose.yml file
-<img width="267" height="29" alt="folder" src="https://github.com/user-attachments/assets/84cf92d0-bdf1-438a-bb99-fcb0f39efb6a" />
-<img width="252" height="38" alt="file" src="https://github.com/user-attachments/assets/b1ab4907-ad44-41ee-bd73-6fd1230fb8d9" />
+<img width="400" alt="folder" src="https://github.com/user-attachments/assets/84cf92d0-bdf1-438a-bb99-fcb0f39efb6a" />
+<img width="400"  alt="file" src="https://github.com/user-attachments/assets/b1ab4907-ad44-41ee-bd73-6fd1230fb8d9" />
 
 
