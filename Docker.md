@@ -80,6 +80,12 @@ A dockerfile is a text file with instructions to build your own Docker image.
 
 ## Kubernetes
 
+Kubernetes is an open source platform used to manage containers like Docker and it helps applications sale automatically, stay reliable and distribute workloads across servers.
+
+- Key features:
+  - scaling => automatically start more containers when there is high traffic
+  - load balancing => spreads traffic across all containers
+  - self healing => if a container crashes, Kubernetes will restart it automatically
 
 
 <img width="927" height="524" alt="kuberinfo" src="https://github.com/user-attachments/assets/72765555-331b-4178-99af-dae40612cd64" />
